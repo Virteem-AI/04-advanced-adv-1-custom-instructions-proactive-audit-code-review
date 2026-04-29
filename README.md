@@ -1,10 +1,26 @@
-# ADV-1 - Custom Instructions, Proactive Audit & Copilot Code Review
+# Starter repo - ADV-1
 
-This exercise configures project instructions, reusable prompts, proactive audits and code review comparison.
+Intentionally simple repository with several audit findings:
 
-Files:
+- Non-compliant naming (`getTasks`, `createTask`).
+- Insufficient input validation.
+- Debug endpoint exposing a fake sensitive value.
+- `debug=True`.
+- Minimal tests.
 
-- `INSTALLATION.md`: prerequisites and setup.
-- `GUIDE.md`: step-by-step exercise instructions.
-- `SCRIPT_VIDEO.md`: French script for the illustration video.
-- `repo/`: starter repository.
+## Setup
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+pytest -v
+```
+
+## To Create During the Exercise
+
+- `.github/copilot-instructions.md`
+- `.github/prompts/audit-security.prompt.md`
+- `.github/prompts/audit-quality.prompt.md`
+- `audit-report.md`
+- `review-comparison.md`
